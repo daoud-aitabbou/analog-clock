@@ -1,0 +1,21 @@
+.clock {
+    width: 350px;
+    height: 350px;
+    border: 12px solid #222;
+    border-radius: 50%;
+    position: relative;
+    background: #fff;
+    box-shadow: 0 15px 40px rgba(0,0,0,.2);
+}
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    border-radius: 10px;
+}
+
+.hour { width: 8px; height: 90px; background: #222; }
+.minute { width: 6px; height: 120px; background: #444; }
+.second { width: 3px; height: 140px; background: #ff3b30; }
